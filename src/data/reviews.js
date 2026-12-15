@@ -161,10 +161,6 @@ const reviewData = [
     author: 'Pam Johnson',
     rating: 5,
     text: 'I would recommend Sam over any other company. He went above and beyond to help us out with our septic issues.',
-<<<<<<< Updated upstream
-    date: '2026-10-27 12:00:00',
-    profilePhotoUrl: 'https://lh3.googleusercontent.com/a-/ALV-UjWhaZf7emRHooiEmAj8MS7AVk0Lgbg_jF_510AxiUkPcDT8Pkj4=w97-h97-p-rp-mo-br100'
-=======
     date: '2026-11-14 12:00:00',
     profilePhotoUrl: 'https://lh3.googleusercontent.com/a-/ALV-UjWhaZf7emRHooiEmAj8MS7AVk0Lgbg_jF_510AxiUkPcDT8Pkj4=w72-h72-p-rp-mo-br100',
   },
@@ -181,7 +177,6 @@ const reviewData = [
     text: 'Fast, reliable and trustworthy service! My mind is at ease about my septic tank and lines. I highly recommend this company! Thank you for your quick service and care!',
     date: '2026-12-07 12:00:00',
     profilePhotoUrl: 'https://lh3.googleusercontent.com/a-/ALV-UjWtbv7ua_cZk-jX5ZIMQm8jnYQ_ZfhTYcldAlS44pn_ctjzCPtf=w72-h72-p-rp-mo-ba12-br100',
->>>>>>> Stashed changes
   }
 ]
 
